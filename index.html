@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="曾科君的个人主页：美食品鉴、游戏日常与个人相册。">
+<meta name="theme-color" content="#201411">
+<title>曾科君 · 美食品鉴家</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav"><div class="nav-inner">
+<a class="brand" href="#home" aria-label="曾科君主页"><span class="brand-mark">曾</span><span>曾科君<small>KEJUN ZENG</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开菜单">☰</button>
+<nav id="navLinks" aria-label="主导航"><a href="#home">首页</a><a href="#about">关于我</a><a href="#tasting">美食手记</a><a href="#daily">生活与游戏</a><a href="#gallery">个人相册</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="hero-bg"></div>
+<div class="hero-content"><div class="hero-profile"><div class="avatar" role="img" aria-label="曾科君的个人照片"></div><div class="eyebrow">美食品鉴家 <span>·</span> FOOD ENTHUSIAST</div></div>
+<h1>曾科君<span>。</span></h1>
+<p class="hero-lead">人间烟火，<br>值得细细品味。</p>
+<p class="hero-copy">爱美食，也爱召唤师峡谷。<br>用味蕾感受世界，用热爱记录生活。</p>
+<a class="button primary" href="#about">认识我</a><a class="button outline" href="#gallery">个人相册</a>
+</div>
+<div class="hero-bottom"><span>美食 · 游戏 · 生活</span><span>一餐一味，皆是生活。</span></div>
+</section>
+<section id="about" class="section about">
+<div class="section-heading"><div><p class="kicker">ABOUT ME</p><h2>关于曾科君</h2></div><p class="section-aside">不止于餐桌，更在于热爱。</p></div>
+<div class="about-grid">
+<div class="portrait"><div class="portrait-image" role="img" aria-label="个人照片"></div><div class="portrait-caption"><strong>曾科君</strong><span>个人照片</span></div></div>
+<div class="about-copy"><h3>认真吃饭，<br>快乐游戏。</h3><p>我是曾科君，一位美食品鉴家。喜欢探索不同风味，也喜欢在闲暇时打开电脑，来一局英雄联盟。</p><p>这里是我的个人空间，收集美味、兴趣与有趣的生活瞬间。</p>
+<div class="facts"><div><span>职业</span><strong>美食品鉴家</strong></div><div><span>兴趣</span><strong>英雄联盟</strong></div><div><span>常用设备</span><strong>雷蛇毒蝰 V3 Pro · 白色</strong></div></div><button class="text-button" id="copyBio">复制个人简介</button></div>
+</div>
+</section>
+<section id="tasting" class="section tasting">
+<div class="section-heading"><div><p class="kicker">TASTING NOTES</p><h2>美食手记</h2></div><p class="section-aside">风味、口感与食物带来的愉悦。</p></div>
+<div class="toolbar"><div id="filters" class="filters" aria-label="筛选美食"><button data-filter="全部" class="active">全部</button><button data-filter="中式">中式</button><button data-filter="西式">西式</button><button data-filter="甜品">甜品</button><button data-filter="收藏">我的收藏 <span id="favCount">0</span></button></div><span class="note">示例品鉴笔记</span></div>
+<div id="cards" class="food-grid"></div>
+</section>
+<section id="daily" class="daily section">
+<div class="section-heading"><div><p class="kicker">OFF THE TABLE</p><h2>餐桌之外</h2></div><p class="section-aside">我的游戏生活与常用设备。</p></div>
+<div class="daily-grid"><article class="game-card"><div class="game-photo" role="img" aria-label="游戏日常图片"></div><div class="game-info"><span class="kicker">闲暇爱好</span><h3>英雄联盟</h3><p>League of Legends</p><p>美食之外，召唤师峡谷也是我的快乐来源。</p></div></article><article class="gear-card"><div class="gear-top"><span class="kicker">日常装备</span><span class="gear-chip">白色</span></div><div class="mouse-art" aria-hidden="true"><div class="mouse"><div class="mouse-left"></div><div class="mouse-right"></div><div class="wheel"></div><div class="mouse-shine"></div></div></div><span class="gear-brand">RAZER 雷蛇</span><h3>毒蝰 V3 Pro</h3><p>我的常用游戏鼠标。</p></article></div>
+</section>
+<section id="gallery" class="section gallery">
+<div class="section-heading"><div><p class="kicker">MOMENTS</p><h2>个人相册</h2></div><p class="section-aside">生活不只有一面。</p></div>
+<div class="gallery-grid">
+<button class="gallery-card" data-gallery="profile" aria-label="查看个人照片"><div class="gallery-image profile-image"></div><div class="gallery-info"><strong>个人照片</strong><span>查看大图</span></div></button>
+<button class="gallery-card" data-gallery="meme" aria-label="查看趣味图片"><div class="gallery-image meme-image"></div><div class="gallery-info"><strong>趣味收藏</strong><span>查看大图</span></div></button>
+<button class="gallery-card" data-gallery="gaming" aria-label="查看游戏日常"><div class="gallery-image gaming-image"></div><div class="gallery-info"><strong>游戏日常</strong><span>查看大图</span></div></button>
+</div>
+</section>
+</main>
+<footer><div class="footer-inner"><div><strong>曾科君<span>。</span></strong><p>美食品鉴家 · 游戏爱好者</p></div><a href="#home" class="button outline">返回顶部</a></div><div class="copyright">© 2026 曾科君 · 个人主页</div></footer>
+<dialog id="detailDialog"><button id="closeDialog" class="close" aria-label="关闭弹窗">×</button><div id="dialogContent"></div></dialog>
+<div id="toast" role="status" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
